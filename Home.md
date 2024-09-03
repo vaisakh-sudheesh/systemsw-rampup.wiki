@@ -51,15 +51,29 @@ Without further adeu, let me get right in to the topics. The section listed belo
 - Observability 
    - strace
    - eBPF
+- Userspace Concepts
+   - Memory Allocators
+   - 
+- Extending Linux Kernel
+   - Adding System Call
+   - Loadable modules
+   - 
 
 ### Compilers
 
--
-- LLVM/MLIR
+- Binutils
+- 
+- Building Compilers
+   - Building and usage of Cross Compilers
+   - Building and usage of LLVM/Clang
+   - Building Android Toolchain
+- Sanitizers
 - Compiler Optimizations
   - PreLink Optimizations
   - Link-time Optimizations
   - Post-link Optimizations
+- LLVM/MLIR
+- 
 
 ### Bootloaders
 
